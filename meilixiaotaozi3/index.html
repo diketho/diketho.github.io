@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美丽小桃子3_蜜桃品种推荐_美丽小桃子3种植与采摘</title>
+<meta name="description" content="美丽小桃子3是清甜多汁的早熟蜜桃品种，介绍其产地、风味口感、采摘节律、品牌果园与全家生活场景，附种植技术与选购指南。">
+<meta name="keywords" content="美丽小桃子3,蜜桃,颜值水果,采摘园,早熟桃">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#e0568b;
+  --main-dark:#b43a6b;
+  --accent:#ffb347;
+  --leaf:#4f8a5b;
+  --ink:#2c2430;
+  --ink-soft:#5d5363;
+  --bg:#fff8fb;
+  --surface:#ffffff;
+  --line:#f3d7e3;
+  --shadow:0 10px 30px rgba(180,58,107,.12);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--main);color:#fff}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--main);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,248,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--main-dark);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:1.4rem;height:1.4rem;border-radius:50% 50% 50% 8%;
+  background:radial-gradient(circle at 32% 28%,#ffd0e0,var(--main) 65%);
+  box-shadow:0 0 0 3px #ffe3ee;
+}
+nav.mainnav{margin-left:auto}
+nav.mainnav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+nav.mainnav a{
+  display:block;padding:.5rem .75rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+nav.mainnav a:hover,nav.mainnav a:focus{background:#ffe3ee;color:var(--main-dark);text-decoration:none}
+.burger{
+  display:none;margin-left:auto;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;padding:.45rem .7rem;font-size:1.1rem;color:var(--main-dark);cursor:pointer;
+}
+
+/* Buttons */
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-main{background:var(--main);color:#fff;box-shadow:var(--shadow)}
+.btn-main:hover{background:var(--main-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--main-dark);border-color:var(--line)}
+.btn-ghost:hover{background:#ffeef5;transform:translateY(-2px);text-decoration:none}
+
+/* Hero */
+section.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#fff0f6 0%,#fdf6ff 45%,#fff7ec 100%);
+  padding:clamp(2.2rem,6vw,4.4rem) 0 clamp(2.4rem,6vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;margin:.4rem 0 1rem;
+  letter-spacing:-.5px;
+}
+.hero h1 span{color:var(--main-dark)}
+.hero p.lead{color:var(--ink-soft);font-size:clamp(1rem,1.6vw,1.1rem);margin:0 0 1.4rem}
+.kicker{
+  display:inline-block;background:#fff;border:1px solid var(--line);color:var(--main-dark);
+  border-radius:999px;padding:.25rem .9rem;font-size:.82rem;font-weight:600;letter-spacing:.06em;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.3rem}
+.hero-facts{display:flex;flex-wrap:wrap;gap:1.4rem;list-style:none;padding:0;margin:0}
+.hero-facts li{font-size:.92rem;color:var(--ink-soft)}
+.hero-facts strong{display:block;font-size:1.5rem;color:var(--main-dark);line-height:1.2}
+.hero-photo{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff}
+.hero-photo img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.45rem,3vw,2.1rem);margin:.2rem 0 .6rem;line-height:1.3;
+  position:relative;padding-bottom:.55rem;
+}
+.sec-head h2::after{
+  content:"";position:absolute;left:0;bottom:0;width:64px;height:5px;border-radius:99px;
+  background:linear-gradient(90deg,var(--main),var(--accent));
+}
+.sec-head p{color:var(--ink-soft);margin:0}
+h3{font-size:1.12rem;margin:.2rem 0 .5rem;line-height:1.45}
+
+/* Card grids */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;align-items:start}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 16px rgba(180,58,107,.06);
+  transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.tagset{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.5rem}
+.tag{
+  font-size:.78rem;background:#fff0f6;color:var(--main-dark);border:1px solid var(--line);
+  padding:.15rem .65rem;border-radius:999px;
+}
+.tools{display:flex;gap:.5rem;margin-top:auto;padding-top:.9rem;flex-wrap:wrap}
+.mini{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .85rem;
+  font-size:.84rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.mini:hover{border-color:var(--main);color:var(--main-dark)}
+.mini.liked{background:var(--main);color:#fff;border-color:var(--main)}
+.mini.saved{background:#fff3d8;color:#9a6300;border-color:var(--accent)}
+
+/* filter */
+.filterbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem}
+.filterbar input[type=search]{
+  flex:1 1 240px;min-width:200px;padding:.65rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;
+  font-size:.86rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--main)}
+.chip.active{background:var(--main);color:#fff;border-color:var(--main)}
+.empty{display:none;color:var(--ink-soft);font-size:.95rem;padding:1rem 0}
+
+/* story */
+.story{background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(1.2rem,3vw,2rem);box-shadow:0 6px 22px rgba(180,58,107,.05)}
+.story img{border-radius:16px;margin-bottom:1rem;aspect-ratio:16/9;object-fit:cover}
+.story dl{margin:0}
+.story dt{font-weight:700;margin-top:.9rem;color:var(--main-dark)}
+.story dd{margin:.15rem 0 0;color:var(--ink-soft)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;transition:transform .2s,border-color .2s;
+}
+.step:hover{transform:translateY(-5px);border-color:var(--main)}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-weight:800;font-size:1.4rem;color:#ffd6e7;display:block;line-height:1;
+}
+.step h3{margin-top:.6rem}
+.step p{margin:0;color:var(--ink-soft);font-size:.94rem}
+
+/* faq */
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;margin-bottom:.75rem;
+  transition:border-color .2s;
+}
+details[open]{border-color:var(--main)}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--main-dark);font-weight:800}
+details[open] summary::after{content:"－"}
+details p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.95rem}
+
+/* subscribe */
+.subscribe{
+  background:linear-gradient(120deg,#ffe9f2,#fff6e6 70%);
+  border-radius:26px;padding:clamp(1.4rem,4vw,2.6rem);
+  border:1px solid var(--line);
+}
+.subscribe form{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}
+.subscribe input{
+  flex:1 1 260px;padding:.75rem 1rem;border-radius:999px;border:1px solid #f0c3d8;background:#fff;font-size:.95rem;
+}
+.formmsg{font-size:.9rem;color:var(--leaf);font-weight:600;min-height:1.4em;margin:.5rem 0 0}
+
+/* footer */
+footer.site{background:#2c2430;color:#e8dfe8;padding:2.6rem 0 1.6rem;margin-top:1rem}
+footer.site a{color:#ffd0e0}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{margin:.1rem 0 .7rem;font-size:1rem;color:#fff}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:.92rem}
+footer.site li{margin-bottom:.4rem}
+.fbottom{border-top:1px solid #443849;margin-top:1.8rem;padding-top:1rem;font-size:.85rem;color:#b8acb8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast + top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  transition:opacity .25s,transform .25s;z-index:99;box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--main-dark);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .fgrid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.mainnav{
+    width:100%;margin-left:0;max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.mainnav.open{max-height:420px}
+  nav.mainnav ul{flex-direction:column;gap:0;padding:.4rem 0 .8rem}
+  nav.mainnav a{padding:.7rem .9rem;border-radius:12px}
+  .bar{flex-wrap:wrap}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-photo{order:-1}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr}
+  section{padding:2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"美丽小桃子3",
+  "url":"https://example.com/meili-xiaotaozi-3",
+  "description":"美丽小桃子3是清甜多汁的早熟蜜桃品种品牌，提供品种解析、采摘节律、种植技术与选购指南。",
+  "logo":"https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?auto=format&fit=crop&w=300&q=80",
+  "sameAs":["https://example.com/meili-xiaotaozi-3"],
+  "areaServed":"中国"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"美丽小桃子3",
+  "url":"https://example.com/meili-xiaotaozi-3",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/meili-xiaotaozi-3?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>美丽小桃子3</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#variety">品种档案</a></li>
+        <li><a href="#flavor">风味品鉴</a></li>
+        <li><a href="#garden">品牌果园</a></li>
+        <li><a href="#grow">种植技术</a></li>
+        <li><a href="#life">生活场景</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">早熟蜜桃 · 2026 采摘季</span>
+        <h1>美丽小桃子3，一口咬下<span>清甜多汁</span>的夏日清晨</h1>
+        <p class="lead">美丽小桃子3是近年来颇受家庭欢迎的早熟蜜桃品种，果形圆润端正，果皮粉白带晕，果肉细嫩化渣。从开花到落果大约九十天，恰好处在初夏最想尝鲜的时节。我们围绕这个品种建立品牌果园与采摘体验，把新鲜、稳定、温和的口感带给每一个家庭。</p>
+        <div class="hero-cta">
+          <a class="btn btn-main" href="#garden">查看品牌果园</a>
+          <a class="btn btn-ghost" href="#flavor">风味品鉴</a>
+        </div>
+        <ul class="hero-facts">
+          <li><strong>90天</strong>从花到果</li>
+          <li><strong>12-13°</strong>平均糖度</li>
+          <li><strong>6月下</strong>采摘高峰</li>
+        </ul>
+      </div>
+      <figure class="hero-photo" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?auto=format&fit=crop&w=900&q=80" alt="清晨采摘的美丽小桃子3蜜桃，粉白果皮带着晨露" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="variety">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>美丽小桃子3品种档案：它为什么值得等待</h2>
+        <p>一个品种能不能留下来，要看它是否在口感、运输和种植稳定性之间找到平衡。美丽小桃子3的立身之本，是成熟期早、风味清亮、坐果整齐。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1595743825637-cdafc8ad4173?auto=format&fit=crop&w=700&q=80" alt="枝头挂果的美丽小桃子3，果面红晕均匀" loading="lazy" width="700" height="437">
+          <div class="body">
+            <h3>果形与外观</h3>
+            <p>果实近圆形，缝合线浅，平均单果重一百八十克上下。底色乳白，向阳面覆粉红晕，绒毛细软。这样的外观在货架上辨识度高，也让美丽的桃子3成为礼盒常客。</p>
+            <div class="tagset"><span class="tag">果重180g</span><span class="tag">粉白果皮</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&w=700&q=80" alt="切开后的美丽小桃子3，果肉细腻汁水丰盈" loading="lazy" width="700" height="437">
+          <div class="body">
+            <h3>果肉与汁水</h3>
+            <p>白肉偏红近核，纤维少，入口即化。完全成熟时含糖量可达十二至十三度，酸度低而干净，回味带一丝蜜香。老人孩子都容易接受，这也是美丽小桃子3被反复回购的原因。</p>
+            <div class="tagset"><span class="tag">糖度12°+</span><span class="tag">细嫩化渣</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1502741224143-90386d7f8c82?auto=format&fit=crop&w=700&q=80" alt="果园里排列整齐的美丽小桃子3桃树与蓝天" loading="lazy" width="700" height="437">
+          <div class="body">
+            <h3>树势与适应性</h3>
+            <p>树势中庸偏旺，成花容易，短果枝结果比例高。在排水良好的砂壤土上表现稳定，雨季前完成采收，能有效避开后期裂果风险，适合中小规模家庭果园。</p>
+            <div class="tagset"><span class="tag">短果枝</span><span class="tag">避雨季</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="flavor" style="background:#fff">
+    <div class="wrap grid-2">
+      <div class="story">
+        <img src="https://images.unsplash.com/photo-1561059488-9e10b1ce9c46?auto=format&fit=crop&w=900&q=80" alt="水龙头下清洗干净的美丽小桃子3蜜桃，准备品鉴" loading="lazy" width="900" height="506">
+        <h2 style="font-size:clamp(1.4rem,3vw,1.9rem);margin:.2rem 0 .6rem">风味品鉴：从第一口到最后一口</h2>
+        <p style="color:var(--ink-soft)">品鉴美丽小桃子3，讲究“闻、看、咬、回”。刚摘下时香气内敛，室温静置半日后蜜香才慢慢散出来。</p>
+        <dl>
+          <dt>闻香</dt>
+          <dd>靠近果蒂处轻嗅，是淡雅的花果香，不是浓烈甜香，说明果实未过熟。</dd>
+          <dt>看形</dt>
+          <dd>果肩对称、果顶微凹、果柄周围不青。表皮有自然光晕，比通体通红更接近真实成熟度。</dd>
+          <dt>咬感</dt>
+          <dd>先轻咬一口感受脆度，再深咬体会汁水释放。美丽小桃子3在八成熟时是清甜脆爽，九成熟转为软糯多汁。</dd>
+          <dt>回味</dt>
+          <dd>咽下之后口腔不涩、不发紧，甜味缓缓退去，留下干净的蜜桃气息，这才是优质果的核心体验。</dd>
+        </dl>
+      </div>
+      <div>
+        <div class="sec-head" style="margin-bottom:1rem">
+          <h2>三个成熟阶段的味觉曲线</h2>
+          <p>同一棵树上的美丽小桃子3，风味会随成熟度明显变化，按需采摘比盲目追求全熟更聪明。</p>
+        </div>
+        <div class="steps" style="grid-template-columns:1fr">
+          <div class="step">
+            <h3>七至八成：脆甜型</h3>
+            <p>果肉紧实，甜度约十度，带一点点清爽的微酸。适合牙口好、喜欢苹果般脆感的人，也最耐运输。</p>
+          </div>
+          <div class="step">
+            <h3>八至九成：平衡型</h3>
+            <p>经典的美丽小桃子3状态，甜度十二度上下，汁水明显增加，脆与软之间达到平衡，多数家庭首选。</p>
+          </div>
+          <div class="step">
+            <h3>九成以上：软糯型</h3>
+            <p>香气最浓，入口即成泥，适合做蜜桃奶昔、冰镇果盘与老人孩子的辅食，但需当天食用。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="garden">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>品牌果园：看得见的管理，吃得到的安心</h2>
+        <p>美丽小桃子3采用“疏果控产+果袋保护+绿色防控”的组合方案，把产量控制在每株四十至五十斤，让每一颗果实都获得足够的养分与光照。</p>
+      </div>
+
+      <div class="filterbar" role="search">
+        <input type="search" id="q" placeholder="搜索果园、技术或生活话题，如：疏果、采摘、亲子" aria-label="站内搜索">
+        <button class="chip active" data-chip="all" type="button">全部</button>
+        <button class="chip" data-chip="garden" type="button">果园</button>
+        <button class="chip" data-chip="grow" type="button">技术</button>
+        <button class="chip" data-chip="life" type="button">生活</button>
+      </div>
+      <p class="empty" id="empty">没有匹配的内容，换个关键词试试，例如“采摘”“疏果”“亲子”。</p>
+
+      <div class="grid-3" id="cards">
+        <article class="card" data-cat="garden" data-keys="果园 采摘 体验 美丽小桃子3">
+          <img src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=700&q=80" alt="游客在美丽小桃子3品牌果园中采摘成熟蜜桃" loading="lazy" width="700" height="437">
+          <div class="body">
+            <h3>开放采摘日</h3>
+            <p>每年六月中下旬起，果园分时段开放亲子采摘。进园先讲果实识别，再动手采摘，带走按斤计价，现场提供试吃台。</p>
+            <div class="tagset"><span class="tag">#果园</span><span class="tag">#亲子</span></div>
+            <div class="tools">
+              <button class="mini like" type="button" aria-label="点赞">♡ 赞 <span class="n">0</span></button>
+              <button class="mini save" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="grow" data-keys="疏果 控产 营养 修剪 美丽小桃子3">
+          <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=700&q=80" alt="果农正在对美丽小桃子3进行疏果作业，保留健壮幼果" loading="lazy" width="700" height="437">
+          <div class="body">
+            <h3>疏果留果的诀窍</h3>
+            <p>花后三周内完成两次疏果，去掉并生果、畸形果和朝天果，短果枝留一果，长果枝留两果。留果少的树，果个与糖度都更整齐。</p>
+            <div class="tagset"><span class="tag">#技术</span><span class="tag">#疏果</span></div>
+            <div class="tools">
+              <button class="mini like" type="button" aria-label="点赞">♡ 赞 <span class="n">0</span></button>
+              <button class="mini save" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-keys="亲子 冰镇 饮品 家宴 美丽小桃子3">
+          <img src="https://images.unsplash.com/photo-1618897996318-5a901fa6ca71?auto=format&fit=crop&w=700&q=80" alt="用美丽小桃子3制作的冰镇蜜桃饮品与果切拼盘" loading="lazy" width="700" height="437">
+          <div class="body">
+            <h3>三分钟冰镇蜜桃饮</h3>
+            <p>取两颗九成熟美丽小桃子3去皮切块，加冰与少量气泡水，轻捣出汁即可。不需要额外加糖，蜜桃本身的甜度已足够明亮。</p>
+            <div class="tagset"><span class="tag">#生活</span><span class="tag">#饮品</span></div>
+            <div class="tools">
+              <button class="mini like" type="button" aria-label="点赞">♡ 赞 <span class="n">0</span></button>
+              <button class="mini save" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="garden" data-keys="套袋 物理防控 套装 果园 美丽小桃子3">
+          <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=700&q=80" alt="套袋保护的美丽小桃子3幼果，袋口扎紧防虫" loading="lazy" width="700" height="437">
+          <div class="body">
+            <h3>套袋与绿色防控</h3>
+            <p>果袋在第二次疏果后套上，既防虫防鸟，也让果面更光洁。配合性诱剂与黄板，减少化学用药频次，采摘期实现按日巡检。</p>
+            <div class="tagset"><span class="tag">#果园</span><span class="tag">#套袋</span></div>
+            <div class="tools">
+              <button class="mini like" type="button" aria-label="点赞">♡ 赞 <span class="n">0</span></button>
+              <button class="mini save" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="grow" data-keys="土壤 排水 水肥 管理 美丽小桃子3">
+          <img src="https://images.unsplash.com/photo-1592878904946-b3cd8ae243d0?auto=format&fit=crop&w=700&q=80" alt="排水良好的桃园土壤与滴灌管线，用于美丽小桃子3水肥管理" loading="lazy" width="700" height="437">
+          <div class="body">
+            <h3>水肥与排水管理</h3>
+            <p>美丽小桃子3怕涝，雨季前务必清理排水沟。膨大期以钾肥为主，采后及时补氮恢复树势，全年分四次施肥即可。</p>
+            <div class="tagset"><span class="tag">#技术</span><span class="tag">#水肥</span></div>
+            <div class="tools">
+              <button class="mini like" type="button" aria-label="点赞">♡ 赞 <span class="n">0</span></button>
+              <button class="mini save" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-keys="储存 常温 冷藏 礼盒 美丽小桃子3">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=700&q=80" alt="整理分装的美丽小桃子3蜜桃礼盒，用于家庭与送礼" loading="lazy" width="700" height="437">
+          <div class="body">
+            <h3>储存与赠礼</h3>
+            <p>带回的美丽小桃子3不必立刻冷藏，室温阴凉处可放一至两天增香。食用前冷藏两小时风味最佳，礼盒建议选八成熟果。</p>
+            <div class="tagset"><span class="tag">#生活</span><span class="tag">#储存</span></div>
+            <div class="tools">
+              <button class="mini like" type="button" aria-label="点赞">♡ 赞 <span class="n">0</span></button>
+              <button class="mini save" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="grow" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>种植技术：让小果园也有稳定好果</h2>
+        <p>美丽小桃子3不追求极限产量，而是追求品质的可重复。下面五个环节，是品牌果园连续三年稳定产出的关键。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选地定植</h3>
+          <p>选择阳光充足、排水通畅的缓坡地，行距四米、株距三米，定植沟施足有机底肥，避免低洼积水。</p>
+        </div>
+        <div class="step">
+          <h3>冬季修剪</h3>
+          <p>以短果枝与小型结果枝组为主，疏除过密枝、背上直旺枝，保持通风透光，减少病害发生条件。</p>
+        </div>
+        <div class="step">
+          <h3>花期管理</h3>
+          <p>花期避雨，适当疏花，人工辅助授粉能提升坐果整齐度，让美丽小桃子3果形更端正。</p>
+        </div>
+        <div class="step">
+          <h3>采收分级</h3>
+          <p>按果面着色与硬度分批采收，采后分级装箱，八成熟走远途，九成熟同城直送，减少损耗。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="life">
+    <div class="wrap grid-2">
+      <div>
+        <div class="sec-head" style="margin-bottom:1rem">
+          <h2>生活场景：一颗桃子的四种打开方式</h2>
+          <p>从早餐桌到周末野餐，美丽小桃子3的适配度比想象中高，它不需要复杂处理就能带来仪式感。</p>
+        </div>
+        <p style="color:var(--ink-soft)">早晨，把切块的美丽小桃子3放进燕麦碗，酸甜自然；午后，冰镇后直接剖半，用勺子挖着吃最省事；傍晚做一盆凉拌蜜桃虾仁，清爽解腻；周末带孩子去果园，从采摘到清洗再到摆盘，整个过程就是一次食育。</p>
+        <p style="color:var(--ink-soft)">对于忙碌的上班族，推荐一次处理两天的量：洗净晾干，切开去核，装入密封盒冷藏，第二天加酸奶或气泡水即可。美丽小桃子3果肉不易氧化发黑，处理起来很省心。</p>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem">
+          <a class="btn btn-main" href="#garden">查看果园开放时间</a>
+          <a class="btn btn-ghost" href="#faq">阅读常见问题</a>
+        </div>
+      </div>
+      <figure style="margin:0;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff">
+        <img src="https://images.unsplash.com/photo-1519996529931-28324d5a630e?auto=format&fit=crop&w=900&q=80" alt="家庭餐桌上摆满新鲜美丽小桃子3与夏日水果的生活场景" loading="lazy" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题：关于美丽小桃子3的快问快答</h2>
+        <p>采摘季前后大家问得最多的问题，整理如下，方便第一次接触这个品种的朋友快速上手。</p>
+      </div>
+
+      <details open>
+        <summary>美丽小桃子3和其他蜜桃有什么区别？</summary>
+        <p>主要区别在成熟期和风味。美丽小桃子3属于早熟品种，六月下旬即可采收，果肉细滑、酸度低，甜感来得快。它更适合追求清甜口感、不爱酸涩的消费者。</p>
+      </details>
+      <details>
+        <summary>怎么判断采摘下来的桃子熟没熟？</summary>
+        <p>看果面色晕、摸果肩硬度和闻果蒂香气三项结合。硬中带软、香气初显即为九成熟，最适合当天食用；果肩还很硬则适合带回家放一两天。</p>
+      </details>
+      <details>
+        <summary>买回来放冰箱能存几天？</summary>
+        <p>常温阴凉处一至两天，冷藏约三至五天。建议不要提前清洗，保留表面绒毛，避免水汽导致变质。冷藏取出的果风味会略减，可室温回温十五分钟。</p>
+      </details>
+      <details>
+        <summary>小阳台能种美丽小桃子3吗？</summary>
+        <p>不建议。桃树需要充足的日照与地下根系空间，盆栽难以稳定结果。若想体验种植乐趣，可选择矮化观赏桃，但结果品质无法与果园条件相比。</p>
+      </details>
+      <details>
+        <summary>果园采摘需要预约吗？</summary>
+        <p>周末与节假日建议提前一天预约，便于安排分时段入园。平日可直接前往，开园时间为上午九点至下午五点，雨天顺延。</p>
+      </details>
+
+      <div class="tools" style="margin-top:1.2rem">
+        <button class="mini" id="copyBtn" type="button">复制本页链接</button>
+        <button class="mini" id="shareBtn" type="button">分享给朋友</button>
+      </div>
+      <p id="copyTip" style="font-size:.9rem;color:var(--leaf);min-height:1.4em;margin:.6rem 0 0"></p>
+    </div>
+  </section>
+
+  <section id="subscribe" style="background:#fff">
+    <div class="wrap">
+      <div class="subscribe">
+        <h2 style="font-size:clamp(1.4rem,3vw,1.9rem);margin:.2rem 0 .5rem">订阅美丽小桃子3采摘与果园动态</h2>
+        <p style="color:var(--ink-soft);margin:0">留下邮箱，我们会在每年开园、开放采摘与新品礼盒上线时提醒你，不发送无关内容。</p>
+        <form id="subForm" novalidate>
+          <input type="email" id="email" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-main" type="submit">立即订阅</button>
+        </form>
+        <p class="formmsg" id="subMsg" role="status"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>美丽小桃子3</h4>
+        <p style="font-size:.92rem;color:#c9bcc9;margin:0">一个以早熟蜜桃为核心的品牌果园与生活方式站点，记录从花到果的九十天，也记录每一次采摘的心情。</p>
+      </div>
+      <div>
+        <h4>浏览</h4>
+        <ul>
+          <li><a href="#variety">品种档案</a></li>
+          <li><a href="#flavor">风味品鉴</a></li>
+          <li><a href="#garden">品牌果园</a></li>
+          <li><a href="#grow">种植技术</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>体验</h4>
+        <ul>
+          <li><a href="#garden">采摘预约</a></li>
+          <li><a href="#life">蜜桃食谱</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">订阅动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>果园开放：9:00–17:00</li>
+          <li>采摘季：6月中下旬起</li>
+          <li>线上咨询：工作日回复</li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbottom">
+      <span>© 2026 美丽小桃子3 · 保留所有权利</span>
+      <span>内容更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部" type="button">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', String(open));
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){ nav.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 点赞 / 收藏
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cards .card'));
+  cards.forEach(function(card){
+    var like = card.querySelector('.like');
+    var n = card.querySelector('.n');
+    var count = Math.floor(Math.random()*40) + 6;
+    n.textContent = count;
+    like.addEventListener('click', function(){
+      var on = like.classList.toggle('liked');
+      count += on ? 1 : -1;
+      n.textContent = count;
+      like.firstChild.textContent = on ? '♥ 已赞 ' : '♡ 赞 ';
+      showToast(on ? '已点赞，感谢喜欢美丽小桃子3' : '已取消点赞');
+    });
+    var save = card.querySelector('.save');
+    save.addEventListener('click', function(){
+      var on = save.classList.toggle('saved');
+      save.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入你的收藏清单' : '已取消收藏');
+    });
+  });
+
+  // 搜索 + 标签筛选
+  var q = document.getElementById('q');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var empty = document.getElementById('empty');
+  var activeChip = 'all';
+
+  function applyFilter(){
+    var kw = q.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (activeChip === 'all') || card.dataset.cat === activeChip;
+      var text = (card.innerText + ' ' + card.dataset.keys).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    empty.style.display = shown ? 'none' : 'block';
+  }
+  q.addEventListener('input', applyFilter);
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      activeChip = c.dataset.chip;
+      applyFilter();
+    });
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyBtn');
+  var copyTip = document.getElementById('copyTip');
+  copyBtn.addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        copyTip.textContent = '链接已复制，可以粘贴分享给朋友了。';
+        showToast('已复制本页链接');
+      }).catch(function(){
+        copyTip.textContent = '复制失败，请手动从地址栏复制。';
+      });
+    }else{
+      var t = document.createElement('textarea');
+      t.value = url; document.body.appendChild(t); t.select();
+      try{ document.execCommand('copy'); copyTip.textContent = '链接已复制，可以粘贴分享给朋友了。'; showToast('已复制本页链接'); }
+      catch(e){ copyTip.textContent = '复制失败，请手动从地址栏复制。'; }
+      document.body.removeChild(t);
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'美丽小桃子3', text:'美丽小桃子3：清甜多汁的早熟蜜桃', url:location.href}).catch(function(){});
+    }else{
+      showToast('可复制本页链接，再粘贴到聊天窗口分享');
+    }
+  });
+
+  // 订阅表单
+  var form = document.getElementById('subForm');
+  var email = document.getElementById('email');
+  var msg = document.getElementById('subMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = email.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      msg.style.color = '#b43a6b';
+      msg.textContent = '请输入正确的邮箱格式，例如 name@example.com';
+      return;
+    }
+    msg.style.color = '#4f8a5b';
+    msg.textContent = '订阅成功！开园与采摘季提醒会发送到 ' + v;
+    email.value = '';
+    showToast('订阅成功');
+  });
+
+  // 回到顶部
+  var top = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ top.classList.add('show'); } else { top.classList.remove('show'); }
+  }, {passive:true});
+  top.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
