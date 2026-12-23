@@ -1,0 +1,897 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>粤正港剧网_港剧资源推荐观看_粤语经典剧集资讯</title>
+<meta name="description" content="粤正港剧网是专注粤语港剧资讯的聚合推荐平台，汇集经典港剧、粤语剧集、演员动态与追剧指南，提供选剧参考与观看资讯。">
+<meta name="keywords" content="粤正港剧网,港剧,粤语剧集,经典港剧,港剧资讯">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.yuezhenggangju.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="粤正港剧网_港剧资源推荐观看_粤语经典剧集资讯">
+<meta property="og:description" content="专注粤语港剧资讯的聚合推荐平台，汇集经典港剧、粤语剧集、演员动态与追剧指南。">
+<meta property="og:url" content="https://www.yuezhenggangju.example/">
+<meta property="og:site_name" content="粤正港剧网">
+<meta name="theme-color" content="#1f6f6b">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#16524f;
+  --brand-light:#e6f2f1;
+  --accent:#c9863a;
+  --accent-light:#fbf1e4;
+  --ink:#1b2b2f;
+  --ink-soft:#4c6266;
+  --line:#d6e2e0;
+  --bg:#f5f9f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(22,82,79,.10);
+  --shadow-hover:0 12px 32px rgba(22,82,79,.18);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(var(--maxw),92vw);margin-inline:auto}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip-link:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand-dark);letter-spacing:.02em;white-space:nowrap}
+.logo-mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),#3aa19b);color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;flex:0 0 auto}
+.nav-toggle{display:none;background:var(--brand-light);border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--brand-dark);cursor:pointer}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{display:block;padding:.5rem .72rem;border-radius:9px;color:var(--ink-soft);font-size:.94rem;font-weight:600;transition:background .2s,color .2s}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.main-nav a[aria-current]{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{position:relative;background:linear-gradient(150deg,#eaf5f4 0%,#f7fbfa 55%,#fdf6ec 100%);padding:3.2rem 0 3rem;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-6vw;top:-6vw;width:34vw;height:34vw;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(31,111,107,.16),rgba(31,111,107,0) 70%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.eyebrow{display:inline-block;background:var(--accent-light);color:#8a5620;font-size:.8rem;font-weight:700;letter-spacing:.12em;padding:.32rem .75rem;border-radius:99px;margin-bottom:1rem}
+h1{font-size:clamp(1.75rem,3.5vw,2.6rem);line-height:1.32;margin:0 0 1rem;color:var(--brand-dark);letter-spacing:.01em}
+.hero p.lead{font-size:1.06rem;color:var(--ink-soft);margin:0 0 1.6rem;max-width:34em}
+.btn{display:inline-block;padding:.72rem 1.5rem;border-radius:10px;font-weight:700;font-size:.96rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(31,111,107,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-light);text-decoration:none}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.hero-stat{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stat strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stat span{font-size:.85rem;color:var(--ink-soft)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{max-width:44em;margin-bottom:1.9rem}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .6rem;color:var(--brand-dark);line-height:1.35}
+.section-head p{margin:.3rem 0 0;color:var(--ink-soft)}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* About / features */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.2rem}
+.feature-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s}
+.feature-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#b9d6d3}
+.feature-card h3{margin:.2rem 0 .5rem;font-size:1.06rem;color:var(--brand-dark)}
+.feature-card p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+.feature-ico{width:42px;height:42px;border-radius:11px;background:var(--brand-light);color:var(--brand);display:grid;place-items:center;font-size:1.15rem;margin-bottom:.7rem}
+
+/* Filter + list */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{background:#fff;border:1px solid var(--line);color:var(--ink-soft);border-radius:99px;padding:.4rem .95rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:all .18s}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{display:flex;gap:.5rem;align-items:center}
+.search-wrap input{width:min(15rem,60vw);padding:.55rem .9rem;border-radius:10px;border:1px solid var(--line);font-size:.9rem;background:#fff;color:var(--ink)}
+.search-wrap input::placeholder{color:#8fa3a6}
+.result-hint{font-size:.86rem;color:var(--ink-soft);margin:0 0 1rem}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:1.4rem}
+.drama-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s}
+.drama-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.drama-thumb{position:relative;overflow:hidden;background:#e3eeed}
+.drama-thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .45s}
+.drama-card:hover .drama-thumb img{transform:scale(1.06)}
+.drama-badge{position:absolute;top:.7rem;left:.7rem;background:rgba(22,82,79,.9);color:#fff;font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:99px;letter-spacing:.04em}
+.drama-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.drama-body h3{margin:0;font-size:1.06rem;color:var(--brand-dark);line-height:1.4}
+.drama-meta{font-size:.82rem;color:#7a8f92;margin:0}
+.drama-body p.desc{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+.drama-actions{display:flex;gap:.6rem;align-items:center;margin-top:.3rem}
+.act-btn{display:inline-flex;align-items:center;gap:.35rem;background:#f2f7f6;border:1px solid var(--line);color:var(--ink-soft);border-radius:9px;padding:.36rem .7rem;font-size:.83rem;font-weight:600;cursor:pointer;transition:all .18s}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.act-btn.liked{background:#fdeee3;border-color:#e6b183;color:#a8651f}
+.act-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.empty-state{grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--ink-soft);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* Timeline */
+.timeline{position:relative;margin-top:1.2rem;padding-left:1.4rem;border-left:2px solid var(--line)}
+.timeline-item{position:relative;padding:0 0 1.6rem 1rem}
+.timeline-item::before{content:"";position:absolute;left:-1.62rem;top:.35rem;width:12px;height:12px;border-radius:50%;background:var(--brand);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-light)}
+.timeline-item h3{margin:0 0 .25rem;font-size:1.02rem;color:var(--brand-dark)}
+.timeline-item time{font-size:.82rem;color:var(--accent);font-weight:700}
+.timeline-item p{margin:.3rem 0 0;font-size:.92rem;color:var(--ink-soft)}
+
+/* People */
+.people-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(13.5rem,1fr));gap:1.2rem}
+.person-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;text-align:center;transition:transform .22s,box-shadow .22s}
+.person-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.person-card img{width:88px;height:88px;border-radius:50%;object-fit:cover;margin:0 auto .8rem}
+.person-card h3{margin:0 0 .15rem;font-size:1.02rem;color:var(--brand-dark)}
+.person-role{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.05em}
+.person-card p{font-size:.88rem;color:var(--ink-soft);margin:.6rem 0 0}
+.person-card button{margin-top:.8rem}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem;max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .chev{transition:transform .25s;color:var(--accent);font-size:1.05rem;flex:0 0 auto}
+.faq-item.open .faq-q .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:20rem}
+.faq-a p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-soft)}
+
+/* Comments */
+.comment-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.comment-form input{flex:1 1 12rem;padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;font-family:inherit;background:#fff}
+.comment-list{display:grid;gap:.9rem}
+.comment-item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem}
+.comment-item strong{color:var(--brand-dark);font-size:.94rem}
+.comment-item time{font-size:.78rem;color:#7a8f92;margin-left:.5rem}
+.comment-item p{margin:.45rem 0 0;font-size:.92rem;color:var(--ink-soft)}
+
+/* Newsletter / CTA */
+.cta-band{background:linear-gradient(135deg,var(--brand-dark),#2b8b85);color:#fff;border-radius:18px;padding:2.2rem;display:grid;grid-template-columns:1.4fr 1fr;gap:1.6rem;align-items:center}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.2vw,1.7rem);color:#fff}
+.cta-band p{margin:0;color:rgba(255,255,255,.85);font-size:.96rem}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:flex-end}
+.cta-form input{flex:1 1 12rem;padding:.7rem .9rem;border-radius:10px;border:0;font-size:.92rem;font-family:inherit}
+.cta-form .btn-primary{background:#fff;color:var(--brand-dark)}
+.cta-form .btn-primary:hover{background:var(--accent-light);color:var(--brand-dark)}
+.form-msg{grid-column:1/-1;font-size:.86rem;color:#ffe6c6;min-height:1.2em}
+
+/* Footer */
+.site-footer{background:#123c3a;color:#c9dbd9;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;margin:0 0 .8rem;color:#a8c3c0}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#c9dbd9;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9fbab7;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast + top */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);background:#123c3a;color:#fff;padding:.65rem 1.2rem;border-radius:99px;font-size:.88rem;box-shadow:0 8px 24px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:0 6px 18px rgba(22,82,79,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:150}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .cta-band{grid-template-columns:1fr}
+  .cta-form{justify-content:flex-start}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 0}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:0 4vw}
+  .main-nav a{padding:.7rem .9rem}
+  .header-inner{position:relative}
+  section{padding:2.4rem 0}
+  .hero{padding:2.2rem 0}
+  .hero-stat{gap:1.1rem}
+  .toolbar{align-items:stretch}
+  .search-wrap input{width:100%}
+  .search-wrap{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .to-top{right:.9rem;bottom:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="粤正港剧网首页">
+      <span class="logo-mark" aria-hidden="true">粤</span>粤正港剧网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" aria-current="page">平台简介</a></li>
+        <li><a href="#dramas">精选剧集</a></li>
+        <li><a href="#news">港剧资讯</a></li>
+        <li><a href="#people">演员观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#community">追剧社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">粤语剧集 · 资讯聚合</span>
+        <h1>粤正港剧网：读懂粤语港剧的选剧地图与追剧风向</h1>
+        <p class="lead">从八十年代的家国长剧到今天的都市律政新作，粤正港剧网以编辑视角整理粤语港剧的观看线索、口碑变化与演员动态，帮助观众在信息繁杂的剧集市场中快速找到对味的那一部。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#dramas">浏览精选剧集</a>
+          <a class="btn btn-ghost" href="#news">查看最新资讯</a>
+        </div>
+        <div class="hero-stat">
+          <div><strong>1200+</strong><span>收录粤语剧集</span></div>
+          <div><strong>36</strong><span>重点演员档案</span></div>
+          <div><strong>每日</strong><span>资讯更新节奏</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=1200&q=70" alt="粤正港剧网编辑整理的粤语港剧剧集封面墙与追剧笔记" width="1200" height="900" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>粤正港剧网在做什么</h2>
+        <p>我们不做无差别堆砌，而是围绕“粤语原声”与“港剧语境”两条主线，把剧集资料、观看指引与口碑讨论整理成可以被快速检索的结构化内容。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-ico" aria-hidden="true">◈</div>
+          <h3>粤语原声优先</h3>
+          <p>粤正港剧网在收录剧集时优先标注粤语原声版本信息，保留配音与原声的区分，让习惯原声观剧的观众少走弯路，也方便对照字幕理解俚语与市井语气。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-ico" aria-hidden="true">◎</div>
+          <h3>剧集资料结构化</h3>
+          <p>每部作品统一整理年份、类型、集数、导演与主要演员，并补充播出背景与收视讨论，形成便于横向比较的条目，而不是零散的口碑片段。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-ico" aria-hidden="true">✦</div>
+          <h3>口碑曲线与长评</h3>
+          <p>编辑团队跟踪剧集开播前后的口碑变化，用中长篇幅分析剧本结构、人物弧光与时代情绪，帮助观众判断一部剧适合下饭还是适合细看。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-ico" aria-hidden="true">◐</div>
+          <h3>演员与幕后档案</h3>
+          <p>从台前演员到编剧、监制与配乐，我们为高频出现的港剧面孔建立长期档案，记录代表作品与角色类型，方便按人找剧。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-ico" aria-hidden="true">◇</div>
+          <h3>追剧节奏提醒</h3>
+          <p>针对周播与一次性上线的不同排播方式，给出每周更新节点与补剧顺序建议，减少在多个平台之间来回翻找的时间成本。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-ico" aria-hidden="true">✧</div>
+          <h3>社区化的观剧讨论</h3>
+          <p>围绕具体角色与名场面展开讨论，评论内容与剧集条目一一对应，让看剧之外的情绪有地方落，也让新观众看到真实的观感参照。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="dramas">
+    <div class="container">
+      <div class="section-head">
+        <h2>精选粤语港剧推荐</h2>
+        <p>按题材标签筛选，或用关键词快速查找。以下条目覆盖家族群像、都市律政、市井生活与悬疑刑侦等常见港剧类型，可点击标签体验筛选效果。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" id="tagBar" role="group" aria-label="剧集题材筛选">
+          <button class="tag-btn active" data-tag="all" type="button">全部</button>
+          <button class="tag-btn" data-tag="家族" type="button">家族群像</button>
+          <button class="tag-btn" data-tag="律政" type="button">都市律政</button>
+          <button class="tag-btn" data-tag="市井" type="button">市井生活</button>
+          <button class="tag-btn" data-tag="悬疑" type="button">悬疑刑侦</button>
+          <button class="tag-btn" data-tag="喜剧" type="button">轻喜剧</button>
+        </div>
+        <div class="search-wrap">
+          <label for="searchInput" class="skip-link">搜索剧集</label>
+          <input id="searchInput" type="search" placeholder="搜索剧名 / 演员 / 关键词" autocomplete="off">
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite">当前显示 8 部剧集</p>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="drama-card" data-tags="家族 家族群像" data-title="香江旧巷 张世杰 郑丽雯">
+          <div class="drama-thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="粤语港剧《香江旧巷》兄弟分家名场面的剧照" width="800" height="500" loading="lazy">
+            <span class="drama-badge">家族群像</span>
+          </div>
+          <div class="drama-body">
+            <h3>香江旧巷</h3>
+            <p class="drama-meta">2025年 · 全32集 · 家族商战</p>
+            <p class="desc">以一间纺织老厂的三代传承为轴，讲述兄弟分家、旧楼拆迁与情感纠葛交织的故事。粤语对白保留了旧街市的语气节奏，是近年家族题材里少见的沉稳笔法，粤正港剧网评分长期居前。</p>
+            <div class="drama-actions">
+              <button class="act-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="num">128</span></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-tags="律政 都市律政" data-title="维港天平 陈启明 何思澄">
+          <div class="drama-thumb">
+            <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=800&q=70" alt="粤语港剧《维港天平》法庭辩论场景的剧照" width="800" height="500" loading="lazy">
+            <span class="drama-badge">都市律政</span>
+          </div>
+          <div class="drama-body">
+            <h3>维港天平</h3>
+            <p class="drama-meta">2024年 · 全28集 · 律政职场</p>
+            <p class="desc">两代大律师在同一桩商业纠纷中立场对立，剧集用大量庭前准备戏份呈现职业判断与个人情感的拉扯。台词密度高，适合喜欢听粤语专业用语与法庭交锋的观众。</p>
+            <div class="drama-actions">
+              <button class="act-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="num">96</span></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-tags="市井 市井生活" data-title="街市阿伯 梁耀祖 苏杏儿">
+          <div class="drama-thumb">
+            <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=800&q=70" alt="粤语港剧《街市阿伯》热闹街市场景的剧照" width="800" height="500" loading="lazy">
+            <span class="drama-badge">市井生活</span>
+          </div>
+          <div class="drama-body">
+            <h3>街市阿伯</h3>
+            <p class="drama-meta">2023年 · 全24集 · 生活轻喜剧</p>
+            <p class="desc">围绕一个街市摊位的搬迁计划展开，写小人物之间的帮衬与算计。对白里满是地道口语，节奏轻快，适合下班后放松观看，也是许多新观众进入粤语港剧的入门之选。</p>
+            <div class="drama-actions">
+              <button class="act-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="num">154</span></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-tags="悬疑 悬疑刑侦" data-title="雾夜重案组 郑世杰 黄敏芝">
+          <div class="drama-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="粤语港剧《雾夜重案组》雨夜街道勘验场景" width="800" height="500" loading="lazy">
+            <span class="drama-badge">悬疑刑侦</span>
+          </div>
+          <div class="drama-body">
+            <h3>雾夜重案组</h3>
+            <p class="drama-meta">2025年 · 全20集 · 悬疑刑侦</p>
+            <p class="desc">五宗看似无关的案件串成一条旧案线索，破案推进依赖口供细节与时间线还原。室内对手戏较多，气氛克制，喜欢慢热推理的观众可以重点关注。</p>
+            <div class="drama-actions">
+              <button class="act-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="num">112</span></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-tags="喜剧 轻喜剧" data-title="茶餐厅二三事 吴家俊 林小曼">
+          <div class="drama-thumb">
+            <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=70" alt="粤语港剧《茶餐厅二三事》茶餐厅内景的剧照" width="800" height="500" loading="lazy">
+            <span class="drama-badge">轻喜剧</span>
+          </div>
+          <div class="drama-body">
+            <h3>茶餐厅二三事</h3>
+            <p class="drama-meta">2022年 · 全30集 · 温情喜剧</p>
+            <p class="desc">以一间老茶餐厅为舞台，每几集讲述一位熟客的小故事。笑点来自日常，情感落点温和，是粤正港剧网多次推荐的重复观看型粤语剧集。</p>
+            <div class="drama-actions">
+              <button class="act-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="num">141</span></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-tags="家族 家族群像" data-title="潮汐下的祖屋 吴国栋 邓婉仪">
+          <div class="drama-thumb">
+            <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=800&q=70" alt="粤语港剧《潮汐下的祖屋》海边老宅的剧照" width="800" height="500" loading="lazy">
+            <span class="drama-badge">家族群像</span>
+          </div>
+          <div class="drama-body">
+            <h3>潮汐下的祖屋</h3>
+            <p class="drama-meta">2026年 · 全26集 · 年代家族</p>
+            <p class="desc">讲述渔村家庭几十年间的迁居与聚散，用一栋祖屋的修缮贯穿全剧。风景镜头与家宴场面并重，粤语旁白带有回忆意味，是粤正港剧网年度推荐剧目之一。</p>
+            <div class="drama-actions">
+              <button class="act-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="num">87</span></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-tags="律政 都市律政" data-title="九楼会议室 冯正业 江若彤">
+          <div class="drama-thumb">
+            <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=70" alt="粤语港剧《九楼会议室》写字楼会议室场景" width="800" height="500" loading="lazy">
+            <span class="drama-badge">都市律政</span>
+          </div>
+          <div class="drama-body">
+            <h3>九楼会议室</h3>
+            <p class="drama-meta">2024年 · 全22集 · 职场群像</p>
+            <p class="desc">聚焦一家会计事务所的晋升季，以会议室为主要战场呈现职场规则与人情往来。台词利落，人物群像饱满，适合关注职场题材的粤语剧集爱好者。</p>
+            <div class="drama-actions">
+              <button class="act-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="num">73</span></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-tags="悬疑 悬疑刑侦" data-title="北角暗号 何俊贤 卓文静">
+          <div class="drama-thumb">
+            <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=800&q=70" alt="粤语港剧《北角暗号》夜间街景与霓虹招牌" width="800" height="500" loading="lazy">
+            <span class="drama-badge">悬疑刑侦</span>
+          </div>
+          <div class="drama-body">
+            <h3>北角暗号</h3>
+            <p class="drama-meta">2023年 · 全18集 · 都市悬疑</p>
+            <p class="desc">一串重复出现的旧式暗号引出沉睡多年的失踪案，主角在追查中重新面对自己的家庭往事。短剧体量，节奏紧凑，是周末一口气刷完的合适选择。</p>
+            <div class="drama-actions">
+              <button class="act-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="num">64</span></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>港剧资讯与行业观察</h2>
+        <p>粤正港剧网编辑团队持续跟踪粤语港剧的拍摄动向、排播安排与口碑话题，用时间线方式呈现最近几个月值得关注的行业信息。</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>冬季排播清单公布，粤语原声版本比例提高</h3>
+          <p>多家制作方在新一季排播计划中明确保留粤语原声轨，并同步提供中文字幕。对于习惯原声观剧的观众来说，这意味着可选择的版本更多，粤正港剧网也已在剧集条目中补充了相应标注。</p>
+        </article>
+        <article class="timeline-item">
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>家族题材回暖，《潮汐下的祖屋》带动旧剧重看</h3>
+          <p>随着《潮汐下的祖屋》热播，社交平台上出现大量关于九十年代家族长剧的重看讨论。编辑统计发现，观众更在意的是人物关系的铺垫是否扎实，而非单纯的场面对抗。</p>
+        </article>
+        <article class="timeline-item">
+          <time datetime="2026-11-05">2026年11月5日</time>
+          <h3>短剧集兴起，十八至二十集成主流体量</h3>
+          <p>制作方倾向于压缩叙事长度，以更密集的节奏争取注意力。粤正港剧网在更新剧集资料时，也开始标注单集时长与整体体量，方便观众按时间预算选剧。</p>
+        </article>
+        <article class="timeline-item">
+          <time datetime="2026-10-20">2026年10月20日</time>
+          <h3>新手入门片单更新，市井生活类被推荐为首选</h3>
+          <p>针对第一次接触粤语港剧的观众，编辑团队更新了入门片单，把生活气息浓、对白密度适中的作品放在前列，降低因快节奏专业题材产生的理解门槛。</p>
+        </article>
+        <article class="timeline-item">
+          <time datetime="2026-10-08">2026年10月8日</time>
+          <h3>幕后人才流动加剧，编剧团队成关注焦点</h3>
+          <p>多部新剧的核心主创来自不同制作团队，剧本风格随之变化。观众讨论的焦点从单一演员扩展至编剧与监制的组合，这也是粤正港剧网新增幕后档案栏目的原因。</p>
+        </article>
+        <article class="timeline-item">
+          <time datetime="2026-09-25">2026年9月25日</time>
+          <h3>经典剧集修复上线，画质提升但不改原对白</h3>
+          <p>一批早期粤语剧集完成高清修复，保留原始对白与配乐。栏目剧集的条目信息同步更新，并补充了当年收视与后续翻拍的对照说明。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="people">
+    <div class="container">
+      <div class="section-head">
+        <h2>演员与幕后观察</h2>
+        <p>粤正港剧网为高频出现在粤语剧集中的面孔建立长期档案，记录角色类型偏好与代表作品，帮助观众按人找剧、按戏路选剧。</p>
+      </div>
+      <div class="people-grid">
+        <article class="person-card">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=70" alt="演员张世杰的档案头像" width="400" height="400" loading="lazy">
+          <h3>张世杰</h3>
+          <span class="person-role">家族剧常客</span>
+          <p>擅长饰演长子与守业者角色，情绪收放克制，在《香江旧巷》中完成了一次与以往不同的角色尝试。</p>
+          <button class="act-btn profile-btn" type="button" data-name="张世杰" data-info="代表作品：《香江旧巷》《潮汐下的祖屋》。角色偏好：家族长子、守业者。粤正港剧网评分均值 8.4。">查看档案</button>
+        </article>
+        <article class="person-card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=70" alt="演员何思澄的档案头像" width="400" height="400" loading="lazy">
+          <h3>何思澄</h3>
+          <span class="person-role">律政剧新锐</span>
+          <p>台词功底扎实，擅长处理法庭交锋与职场对话，近年在都市律政题材中稳定输出。</p>
+          <button class="act-btn profile-btn" type="button" data-name="何思澄" data-info="代表作品：《维港天平》《九楼会议室》。角色偏好：律师、职场新人。粤正港剧网评分均值 8.2。">查看档案</button>
+        </article>
+        <article class="person-card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=70" alt="演员梁耀祖的档案头像" width="400" height="400" loading="lazy">
+          <h3>梁耀祖</h3>
+          <span class="person-role">市井喜剧担当</span>
+          <p>节奏感极佳，能把日常对话演出层次，是轻喜剧与生活题材中的重要面孔。</p>
+          <button class="act-btn profile-btn" type="button" data-name="梁耀祖" data-info="代表作品：《街市阿伯》《茶餐厅二三事》。角色偏好：摊主、邻里长辈。粤正港剧网评分均值 8.5。">查看档案</button>
+        </article>
+        <article class="person-card">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=400&q=70" alt="演员黄敏芝的档案头像" width="400" height="400" loading="lazy">
+          <h3>黄敏芝</h3>
+          <span class="person-role">悬疑刑侦女主</span>
+          <p>气质冷静，在刑侦题材中常扮演判断果断的执法者形象，破案戏处理得细致。</p>
+          <button class="act-btn profile-btn" type="button" data-name="黄敏芝" data-info="代表作品：《雾夜重案组》《北角暗号》。角色偏好：督察、调查记者。粤正港剧网评分均值 8.1。">查看档案</button>
+        </article>
+        <article class="person-card">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=400&q=70" alt="监制郑汉生的幕后档案头像" width="400" height="400" loading="lazy">
+          <h3>郑汉生</h3>
+          <span class="person-role">幕后监制</span>
+          <p>偏好群像叙事，擅长在多线结构中保持节奏与人物清晰度，是近年家族剧的重要推手。</p>
+          <button class="act-btn profile-btn" type="button" data-name="郑汉生" data-info="参与作品：《香江旧巷》《潮汐下的祖屋》。创作特点：多线群像、家庭关系。">查看档案</button>
+        </article>
+        <article class="person-card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=70" alt="演员苏杏儿的档案头像" width="400" height="400" loading="lazy">
+          <h3>苏杏儿</h3>
+          <span class="person-role">生活剧熟脸</span>
+          <p>表演自然，擅长处理细微的情绪转折，在轻喜剧阵容中常起到稳定整体的作用。</p>
+          <button class="act-btn profile-btn" type="button" data-name="苏杏儿" data-info="代表作品：《街市阿伯》《茶餐厅二三事》。角色偏好：邻家女性、小店主。粤正港剧网评分均值 8.3。">查看档案</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>关于粤正港剧网的常见问题</h2>
+        <p>整理观众最常询问的几个问题，涵盖平台定位、选剧建议与内容更新方式。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">粤正港剧网提供剧集在线播放吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>粤正港剧网定位为资讯与推荐平台，主要提供剧集资料、口碑分析与观看线索，不直接承载播放服务。观众可依据条目中的版本说明与排播信息，前往正规播出渠道观看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">第一次看粤语港剧，应该从哪一部开始？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>建议从市井生活与轻喜剧类型入手，例如《茶餐厅二三事》或《街市阿伯》。这类作品对白密度适中、语境日常，便于建立对粤语语感的熟悉度，再逐步过渡到律政与悬疑题材。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">剧集评分与口碑信息怎么来的？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>评分由编辑评审与社区评论共同参考形成，重点考察剧本结构、人物弧光与表演完成度。口碑记录会随剧集播出进程更新，并在剧集条目中标注调整时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向粤正港剧网推荐一部粤语剧集？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可通过页面底部的投稿通道或社区评论提交剧名、年份与推荐理由。编辑团队会核对基本信息，符合收录标准的作品将进入待整理队列，并在完成资料校对后上线。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面多久更新一次？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>资讯栏目保持每日更新节奏，剧集条目与演员档案则按排播变化与资料完善情况持续修订。大型专题如季度片单会在每季末集中整理发布。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community">
+    <div class="container">
+      <div class="section-head">
+        <h2>追剧社区与观剧笔记</h2>
+        <p>留下你的观剧感受，或看看其他观众如何评价近期热门粤语港剧。评论仅在本页展示，用于交流选剧体验。</p>
+      </div>
+      <form class="comment-form" id="commentForm">
+        <label for="commentName" class="skip-link">昵称</label>
+        <input id="commentName" type="text" placeholder="你的昵称" maxlength="20" required>
+        <label for="commentText" class="skip-link">评论内容</label>
+        <input id="commentText" type="text" placeholder="写下你对某部粤语港剧的看法…" maxlength="120" required>
+        <button class="btn btn-primary" type="submit">发布评论</button>
+      </form>
+      <div class="comment-list" id="commentList" aria-live="polite">
+        <article class="comment-item">
+          <strong>维港夜雨</strong><time datetime="2026-12-02">2026-12-02</time>
+          <p>《香江旧巷》的兄弟分家戏处理得很克制，没有靠大吼大叫，反而让粤语对白的重量表现出来，粤正港剧网的推荐准确。</p>
+        </article>
+        <article class="comment-item">
+          <strong>油麻地阿Ken</strong><time datetime="2026-11-30">2026-11-30</time>
+          <p>按粤正港剧网的入门片单看了《茶餐厅二三事》，确实适合第一次听粤语原声，对白日常，笑点不难懂。</p>
+        </article>
+        <article class="comment-item">
+          <strong>罗湖小陈</strong><time datetime="2026-11-27">2026-11-27</time>
+          <p>希望多更新一些悬疑刑侦类条目的版本说明，尤其是粤语原声与字幕是否同步的问题，这对追剧体验影响很大。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>订阅粤正港剧网每周剧集简报</h2>
+          <p>每周一次，汇总新增粤语剧集条目、口碑变化与排播提醒，不打扰，可随时取消。</p>
+        </div>
+        <form class="cta-form" id="subForm">
+          <label for="subEmail" class="skip-link">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="输入你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅简报</button>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>粤正港剧网</h3>
+        <p>专注粤语港剧资讯与剧集推荐的聚合平台，整理经典港剧资料、演员动态与观看线索，帮助观众高效选剧。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">平台简介</a></li>
+          <li><a href="#dramas">精选剧集</a></li>
+          <li><a href="#news">港剧资讯</a></li>
+          <li><a href="#people">演员观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门标签</h3>
+        <ul>
+          <li><a href="#dramas">粤语剧集</a></li>
+          <li><a href="#dramas">经典港剧</a></li>
+          <li><a href="#dramas">家族群像</a></li>
+          <li><a href="#dramas">悬疑刑侦</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与我们</h3>
+        <ul>
+          <li><a href="#community">追剧社区</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#community">投稿推荐</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 粤正港剧网 · 粤语港剧资讯与推荐平台</span>
+      <span>内容仅供观剧参考，剧集信息以正规播出渠道为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav toggle */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast helper */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Filter + search */
+  var tagBar = document.getElementById('tagBar');
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.drama-card'));
+  var resultHint = document.getElementById('resultHint');
+  var cardGrid = document.getElementById('cardGrid');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var textAll = card.textContent.toLowerCase();
+      var tagMatch = currentTag === 'all' || tags.indexOf(currentTag) > -1;
+      var kwMatch = kw === '' || title.indexOf(kw) > -1 || textAll.indexOf(kw) > -1;
+      var show = tagMatch && kwMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var oldEmpty = cardGrid.querySelector('.empty-state');
+    if(oldEmpty) oldEmpty.remove();
+    if(visible === 0){
+      var d = document.createElement('div');
+      d.className = 'empty-state';
+      d.textContent = '没有找到匹配的粤语港剧，试试更换标签或输入其他关键词。';
+      cardGrid.appendChild(d);
+    }
+    resultHint.textContent = '当前显示 ' + visible + ' 部剧集';
+  }
+
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag-btn');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag-btn'), function(b){
+      b.classList.remove('active');
+    });
+    btn.classList.add('active');
+    currentTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+
+  /* Like / Save / Share */
+  cardGrid.addEventListener('click', function(e){
+    var btn = e.target.closest('.act-btn');
+    if(!btn) return;
+    if(btn.classList.contains('like-btn')){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var numEl = btn.querySelector('.num');
+      var cur = parseInt(numEl.textContent, 10);
+      numEl.textContent = liked ? cur + 1 : cur - 1;
+      btn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+      showToast(liked ? '已为这部粤语港剧点赞' : '已取消点赞');
+    } else if(btn.classList.contains('save-btn')){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入你的追剧收藏' : '已从收藏中移除');
+    } else if(btn.classList.contains('share-btn')){
+      var card = btn.closest('.drama-card');
+      var name = card ? card.querySelector('h3').textContent : '粤语港剧';
+      var url = location.href.split('#')[0] + '#dramas';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('已复制《' + name + '》推荐链接');
+        }).catch(function(){
+          showToast('分享提示：请复制地址栏链接分享《' + name + '》');
+        });
+      } else {
+        showToast('分享提示：《' + name + '》链接已生成，可手动复制');
+      }
+    }
+  });
+
+  /* Person profile modal-ish via toast */
+  document.querySelectorAll('.profile-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      showToast(btn.getAttribute('data-name') + '｜' + btn.getAttribute('data-info'));
+    });
+  });
+
+  /* FAQ accordion */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.contains('open');
+    Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(it){
+      it.classList.remove('open');
+      var b = it.querySelector('.faq-q');
+      if(b) b.setAttribute('aria-expanded','false');
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* Comments */
+  var commentForm = document.getElementById('commentForm');
+  var commentList = document.getElementById('commentList');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('commentName').value.trim();
+    var text = document.getElementById('commentText').value.trim();
+    if(!name || !text){
+      showToast('请填写昵称和评论内容');
+      return;
+    }
+    var now = new Date();
+    var pad = function(n){ return n < 10 ? '0' + n : '' + n; };
+    var dateStr = now.getFullYear() + '-' + pad(now.getMonth()+1) + '-' + pad(now.getDate());
+    var art = document.createElement('article');
+    art.className = 'comment-item';
+    var strong = document.createElement('strong');
+    strong.textContent = name;
+    var time = document.createElement('time');
+    time.setAttribute('datetime', dateStr);
+    time.textContent = dateStr;
+    var p = document.createElement('p');
+    p.textContent = text;
+    art.appendChild(strong);
+    art.appendChild(time);
+    art.appendChild(p);
+    commentList.insertBefore(art, commentList.firstChild);
+    commentForm.reset();
+    showToast('评论已发布，感谢你的观剧分享');
+  });
+
+  /* Subscribe */
+  var subForm = document.getElementById('subForm');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      formMsg.textContent = '请输入有效的邮箱地址。';
+      return;
+    }
+    formMsg.textContent = '订阅成功，下一期粤正港剧网简报将发送至 ' + email;
+    subForm.reset();
+    showToast('已完成简报订阅');
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "粤正港剧网",
+  "url": "https://www.yuezhenggangju.example/",
+  "description": "粤正港剧网是专注粤语港剧资讯的聚合推荐平台，汇集经典港剧、粤语剧集、演员动态与追剧指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "粤正港剧网",
+    "url": "https://www.yuezhenggangju.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.yuezhenggangju.example/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
